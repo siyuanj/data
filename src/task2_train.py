@@ -177,3 +177,9 @@ def main():
     plt.xlabel('Epoch')
 
     plt.tight_layout()
+    plt.savefig(os.path.join(RESULTS_DIR, 'task2_training_curve.png'))
+    print("训练曲线已保存至 results/task2_training_curve.png")
+
+
+if __name__ == '__main__':
+    main()
